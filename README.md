@@ -21,7 +21,4 @@ Développeur Full-Stack Junior spécialisé en **Angular**, **Spring Boot** et *
 ![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white)
 
----
 
-
-![Stats GitHub](https://github-readme-stats.vercel.app/api?username=VOTRE-PSEUDO&show_icons=true&theme=default)
